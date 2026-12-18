@@ -4,7 +4,7 @@
 Livewire · React / TypeScript · PostgreSQL / PostGIS · Docker · Desarrollo con Agentes IA (SDD)  
 Formosa Capital, Argentina · Disponible remoto (AR/LATAM) o presencial/híbrido en Formosa
 
-[LinkedIn](https://www.linkedin.com/in/antonio-gabriel-pineda/) · [Email](mailto:gabrielp2806@gmail.com)
+[Porfolio Web](https://gabiota2806.github.io) · [LinkedIn](https://www.linkedin.com/in/antonio-gabriel-pineda/) · [Email](mailto:gabrielp2806@gmail.com)
 
 ---
 
@@ -32,5 +32,6 @@ Formosa Capital, Argentina · Disponible remoto (AR/LATAM) o presencial/híbrido
 
 ## Contacto
 
+- **Porfolio:** [gabiota2806.github.io](https://gabiota2806.github.io)
 - **LinkedIn:** [antonio-gabriel-pineda](https://www.linkedin.com/in/antonio-gabriel-pineda/)
 - **Email:** `gabrielp2806@gmail.com`
